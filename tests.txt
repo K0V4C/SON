@@ -1,0 +1,25 @@
+Svi ok, treba da radi
+cargo run -- -p New -n 4 -m 0 -o "ATTACK"
+
+Svi lojalni odluce ATTACK
+cargo run -- -p New -n 4 -m 1 -o "ATTACK"
+
+Svi lojalni odluce default
+cargo run -- -p New -n 4 -m 1 -o "ATTACK" --faulty-source
+
+Svi lojalni odluce napad
+cargo run -- -p New -n 7 -m 2 -o "ATTACK"
+
+Svi odluce napad
+cargo run -- -p New -n 3 -m 0 -o "ATTACK"
+
+Svi lojl,ani odluce default
+cargo run -- -p New -n 7 -m 2 -o "ATTACK" --faulty-source
+
+Moze svasta da bude
+cargo run -- -p New -n 4 -m 2 -o "ATTACK"
+
+
+Rehidracija, obavezno komentarisi
+cargo run -- -p New -n 4 -m 1 -o "ATTACK"
+cargo run -- -p Rehydrate -f snapshot_simulation.json
